@@ -1,3 +1,4 @@
+"""Bidirectional BFS maze solver: smaller-frontier expansion on a padded byte grid."""
 import os
 
 
